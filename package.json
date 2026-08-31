@@ -1,0 +1,14 @@
+{
+  "name": "tp-02-modulos-asincronia-npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/archivos.js && node --check src/juegos.js"
+  },
+  "dependencies": {
+    "picocolors": "^1.0.0"
+  }
+}

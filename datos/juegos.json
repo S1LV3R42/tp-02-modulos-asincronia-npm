@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Catan",
+    "editorial": "Devir",
+    "anio": 1995,
+    "jugadoresMin": 3,
+    "jugadoresMax": 4,
+    "categorias": ["Estrategia", "Negociación"],
+    "disponible": true
+  },
+  {
+    "titulo": "Carcassonne",
+    "editorial": "Hans im Glück",
+    "anio": 2000,
+    "jugadoresMin": 2,
+    "jugadoresMax": 5,
+    "categorias": ["Colocación de losetas", "Familiar"],
+    "disponible": true
+  },
+  {
+    "titulo": "Aventureros al Tren",
+    "editorial": "Days of Wonder",
+    "anio": 2004,
+    "jugadoresMin": 2,
+    "jugadoresMax": 5,
+    "categorias": ["Rutas", "Familiar"],
+    "disponible": false
+  },
+  {
+    "titulo": "Dixit",
+    "editorial": "Libellud",
+    "anio": 2008,
+    "jugadoresMin": 3,
+    "jugadoresMax": 6,
+    "categorias": ["Deducción", "Cartas", "Arte"],
+    "disponible": true
+  }
+]
